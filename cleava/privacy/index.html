@@ -21,7 +21,7 @@
     <section class="card">
       <h2>In short</h2>
       <p>Cleava cleans your iPhone on your iPhone. Your photos, videos, contacts and calendar are read and changed on the device and are never uploaded. There are no accounts.</p>
-      <p>The app does send some data: usage analytics, crash reports, bug reports and feature requests you choose to send, ads from Google AdMob in the free version, campaign and revenue measurement through AppMetrica, and purchase records through Adapty if you buy PRO. Each is explained below.</p>
+      <p>The app does send some data: usage analytics, crash reports, bug reports and feature requests you choose to send, ads from Google AdMob in the free version, campaign and revenue measurement through AppMetrica, Meta and Google, and purchase records through Adapty if you buy PRO. Each is explained below.</p>
     </section>
 
     <section class="card">
@@ -34,7 +34,7 @@
     <section class="card">
       <h2>What leaves your iPhone</h2>
 
-      <p><strong>Usage analytics (Google Firebase Analytics).</strong> In the App Store version, Cleava records which screens and features are used, together with the device model, iOS version, app version, device memory, language and region. Events carry a random ID created by the app and kept in the Keychain, so a reinstall counts as the same install. This ID is not linked to your name or email.</p>
+      <p><strong>Usage analytics (Google Firebase Analytics).</strong> In the App Store version, Cleava records which screens and features are used, together with the device model, iOS version, app version, device memory, language and region. Events carry a random ID created by the app and kept in the Keychain, so a reinstall counts as the same install. This ID is not linked to your name or email. Firebase also records purchases of PRO, with the product and its price, and uses your device's advertising identifier only if you allow tracking when iOS asks, so we can see which of our Google ads brought an install. In the EEA, the UK and Switzerland, Google uses this data for advertising only if you consent; you can change this later in Cleava under <strong>Settings → Ad Privacy Choices</strong>.</p>
 
       <p><strong>Crash reports and diagnostics (Google Firebase Crashlytics and Performance Monitoring).</strong> If the app crashes, a crash report is sent. On the next launch the app also sends its diagnostic log for the session that crashed, with the device model, iOS version and app version. The log describes what the app was doing, such as "scan finished". It does not contain your photos, contact names or file names.</p>
 
@@ -51,16 +51,19 @@
       <p><strong>Subscriptions (Adapty).</strong> If you buy or restore PRO, Apple handles the payment. Adapty receives the purchase record and subscription status together with an anonymous ID, device information and your IP address, so the app knows whether PRO is active. Cleava never sees your payment details.</p>
 
       <p><strong>Campaign measurement (AppMetrica).</strong> In the App Store version, Cleava also sends its usage events and the same random Keychain ID to AppMetrica, so we can see which of our own ads or links brought an install and what it earned. AppMetrica also receives device and app information and your IP address, from which it estimates your city (for users in the EU it does not store the full IP address); what the ads shown in the free version earned; and, from Adapty, your subscription events such as trials, renewals and refunds, with their price. It uses your device's advertising identifier only if you allow tracking when iOS asks. In the EEA, the UK and Switzerland, nothing is sent to AppMetrica unless you consent to storing information on your device and to measuring advertising performance; you can change this later in Cleava under <strong>Settings → Ad Privacy Choices</strong>.</p>
+
+      <p><strong>Campaign measurement (Meta).</strong> In the App Store version, Cleava uses Meta's SDK to tell Meta when the app is installed and opened, and when PRO is bought, with its price, so we can see which of our ads on Facebook and Instagram brought an install. Meta also receives device and app information, your IP address, and an anonymous ID created by its SDK. Adapty may send Meta your subscription events, such as trials and renewals, with their price, matched by that ID. Meta uses your device's advertising identifier only if you allow tracking when iOS asks. Cleava has no Facebook login and never sends Meta your name, email or contacts. In the EEA, the UK and Switzerland, no app events are sent to Meta unless you consent to storing information on your device and to measuring advertising performance; you can change this later in Cleava under <strong>Settings → Ad Privacy Choices</strong>.</p>
     </section>
 
     <section class="card">
       <h2>Service providers</h2>
       <p>These companies process data for Cleava under their own privacy policies:</p>
       <ul>
-        <li><a href="https://firebase.google.com/support/privacy">Google Firebase</a> for analytics, crash reports, app settings, bug reports and feature requests</li>
+        <li><a href="https://firebase.google.com/support/privacy">Google Firebase</a> for analytics (including measuring our Google ads), crash reports, app settings, bug reports and feature requests</li>
         <li><a href="https://policies.google.com/technologies/partner-sites">Google AdMob</a> for ads</li>
         <li><a href="https://adapty.io/privacy">Adapty</a> for subscriptions</li>
         <li><a href="https://appmetrica.yandex.com/docs/en/data-security/gdpr">AppMetrica</a> for measuring which ads and links bring installs, and what they earn</li>
+        <li><a href="https://www.facebook.com/privacy/policy/">Meta</a> for measuring which of our Facebook and Instagram ads bring installs and purchases</li>
         <li><a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a> for the speed test</li>
       </ul>
       <p>Cleava does not sell your personal data.</p>
@@ -78,7 +81,7 @@
 
     <section class="card">
       <h2>Keeping and deleting data</h2>
-      <p>Bug reports, feature requests and diagnostic logs are kept until they are no longer needed to fix problems or plan the app, or until you ask for them to be deleted. Analytics and crash data are kept according to the retention settings of Google Firebase and AppMetrica.</p>
+      <p>Bug reports, feature requests and diagnostic logs are kept until they are no longer needed to fix problems or plan the app, or until you ask for them to be deleted. Analytics and crash data are kept according to the retention settings of Google Firebase, AppMetrica and Meta.</p>
       <p>Because Cleava has no accounts, we can't look you up by name. To have something deleted, email us and describe it, for example when you sent a bug report and what it said.</p>
     </section>
 
